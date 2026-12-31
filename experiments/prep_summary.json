@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "dev_fraction_target": 0.1,
+  "fever_raw": 145449,
+  "fever_usable": 109810,
+  "fever_skipped_nei": 35639,
+  "fever_skipped_missing_ev": 0,
+  "ragtruth_source_rows": 2965,
+  "ragtruth_tasks": {
+    "Summary": 943,
+    "Data2txt": 1033,
+    "QA": 989
+  },
+  "halueval_stats": {
+    "qa": {
+      "raw_pairs": 10000,
+      "dropped_ragtruth_overlap": 0,
+      "dropped_empty": 0,
+      "kept_pairs": 10000,
+      "kept_rows": 20000
+    },
+    "dialogue": {
+      "raw_pairs": 10000,
+      "dropped_ragtruth_overlap": 0,
+      "dropped_empty": 0,
+      "kept_pairs": 10000,
+      "kept_rows": 20000
+    },
+    "summarization": {
+      "raw_pairs": 10000,
+      "dropped_ragtruth_overlap": 725,
+      "dropped_empty": 0,
+      "kept_pairs": 9275,
+      "kept_rows": 18550
+    }
+  },
+  "halueval_total_rows": 58550,
+  "halueval_total_overlap_dropped": 725,
+  "combined_total": 168360,
+  "train_rows": 151523,
+  "dev_rows": 16837,
+  "train_entailment_pct": 64.91,
+  "dev_entailment_pct": 65.06,
+  "train_by_source": {
+    "fever": 98769,
+    "halueval_qa": 18000,
+    "halueval_dialogue": 18080,
+    "halueval_summarization": 16674
+  },
+  "dev_by_source": {
+    "halueval_summarization": 1876,
+    "fever": 11041,
+    "halueval_qa": 2000,
+    "halueval_dialogue": 1920
+  },
+  "group_overlap_train_vs_dev": 0,
+  "fever_claim_overlap_vs_heldout_dev": 3,
+  "fever_claim_overlap_vs_step5_200": 0
+}
